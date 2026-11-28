@@ -15,6 +15,11 @@ cells adds the position to each offset, so a T at (4, 0) occupies
 7. The bag
 8. Play
 '''
+
+'''
+System Desing Principles:
+
+'''
 # Imports
 import pygame
 import random
